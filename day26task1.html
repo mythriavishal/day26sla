@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class bankAccount{
+            #balance;
+            constructor(balance=0){
+                this.#balance=balance;
+            }
+            deposit(amount){
+                this.#balance+=amount;
+                console.log(`You have depositted ${amount}`);
+            }
+            withdraw(amount){
+                this.#balance-=amount;
+                console.log(`You have withdrew ${amount}`);
+            }
+            getBalance(){
+                console.log(`Your current balance is: ${this.#balance}`);
+            }
+        }
+        let c=new bankAccount;
+        c.deposit(1000);
+        c.withdraw(500);
+        c.getBalance();
+    </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Car{
+            #brand;
+            constructor(brand,speed){
+                this.#brand=brand;
+                this.speed=speed;
+
+            }
+            getBrand(){
+                return this.#brand;
+            }
+            changeSpeed(value){
+                this.value1=this.speed;
+                this.speed+=value;
+                console.log(`The car is now going in ${this.speed} from ${this.value1}`);
+
+            }
+        }
+        car1=new Car("TOYOTA",100);
+
+        console.log(car1.getBrand());
+        car1.changeSpeed(200);
+
+        car1.brand="BMW";
+        console.log(car1.getBrand());
+    </script>
+</body>
+</html>

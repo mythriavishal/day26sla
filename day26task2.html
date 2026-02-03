@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class user{
+            #password;
+            constructor(password){
+                this.#password=password;
+            }
+            changePassword(oldPwd,newPwd){
+                if(oldPwd==this.#password){
+                    this.#password=newPwd;
+                    console.log(`The password has been changed from ${oldPwd} to ${this.#password}`);
+                    
+                }
+                else{
+                    console.log("You have entered the old pass incorrectly. Try again");
+                }
+
+            }
+
+        }
+        let user1=new user("vishal123");
+
+        user1.changePassword("vishal123","vishal");
+
+        let user2=new user("angel");
+
+        user2.changePassword("angel123","angel");
+    </script>
+</body>
+</html>

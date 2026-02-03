@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class greeting{
+            constructor(name,time){
+                this.time=time;
+                this.name=name;
+
+            }
+            greet(){
+                if(arguments.length=0){
+                    console.log("Hello!");
+
+
+                }
+                if(arguments.length=2){
+                    console.log(`Good ${this.time} , ${this.name}`);
+                }
+                else if(arguments.length=1){
+                    console.log(`${this.name}`);
+                }
+                
+            }
+        }
+         let g1=new greeting("Vishal","evening");
+
+         g1.greet();
+    </script>
+</body>
+</html>
